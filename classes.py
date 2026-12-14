@@ -15,6 +15,8 @@ class student_Personal :
         print ("Mother's Name :",self.__mother_name)
         print ("Phone No. :",self.__phone)
         print ("End....")
+    def access_private(self):
+        self.__call()
 
 class student_academic:
     def __init__(self,name,college, branch, roll , semester,cgpa):
@@ -35,6 +37,8 @@ class student_academic:
         print("Semester : ",self.semester)
         print("CGPA: ",self.cgpa)
 
+
+class student_Protected:
     def __init__(self,friend1,friend2,friend3):
         self._friend1=friend1
         self._friend2=friend2
@@ -47,6 +51,20 @@ class student_academic:
         print("Friend 1 = ",self._friend1)
         print("Friend 2 = ",self._friend2)
         print("Friend 3 = ",self._friend3)
+
+    def access_protected(self):
+            self._Display2()
+
+
+
+student=student_academic("Sahil Singh",'UPSIFS','BTECH','2512','3','8.48')
+student.display()
+
+Student1= student_Personal("Rahul singh","Reena Singh","9978689321")
+Student1.access_private()
+
+student2= student_Protected("Vani Patel","Ravi","Nikhil")
+student2.access_protected()
 
 
 
