@@ -1,0 +1,6 @@
+Explanation:
+
+publicData is accessed directly using obj.publicData.
+_protectedData is accessed using obj._protectedData (allowed but discouraged by convention).
+__privateData is accessed inside the class using self.__privateData.
+Outside the class, private data is accessed using name mangling: obj._Super__privateData.
